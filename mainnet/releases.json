@@ -10,78 +10,78 @@
    "size": 42775304,
    "built": "2026-11-17T00:32:27Z",
    "activation_height": 22100000,
-   "activation_key": "aa2007_activation_height",
    "activations": [
     {
-     "key": "aa1998_activation_height",
+     "id": "validator-bonds-and-airdrop-tranches",
      "height": 625000,
-     "name": "Validator seat lock and airdrop schedule",
-     "summary": "Seeded validator seats keep their one-year lock; airdrop tranches follow the emission start."
+     "name": "Validator bonds and airdrop tranches",
+     "summary": "Seeded validator bonds stay locked for one year; airdrop tranches follow the emission start."
     },
     {
-     "key": "aa2001_activation_height",
+     "id": "operation-rule-matching",
      "height": 845000,
-     "name": "Scheduled-change safeguards",
-     "summary": "A scheduled change runs only under the rules that apply to its own operation."
+     "name": "Operation rule matching",
+     "summary": "An operation runs only under the rules that apply to it."
     },
     {
-     "key": "aa2007_activation_height",
+     "id": "named-agents",
      "height": 22100000,
      "name": "Named agents",
      "summary": "Named agents with policies, signatures bound to this chain's genesis, and trading safety fixes."
     },
     {
-     "key": "aa2053_activation_height",
+     "id": "two-round-batch-commit",
      "height": 45920769,
      "name": "Two-round batch commit",
      "summary": "Each batch is committed in two voting rounds (prepare, commit)."
     },
     {
-     "key": "bridge_v4_activation_height",
+     "id": "bridge-vault",
      "height": 54536865,
      "name": "Bridge vault",
      "summary": "Deposits and withdrawals through the vault on Arbitrum One, attested by the validators."
     },
     {
-     "key": "aa2078_activation_height",
+     "id": "cancel-on-disconnect-switch",
      "height": 85727000,
      "name": "Cancel-on-disconnect switch",
      "summary": "An account can have all its orders cancelled at a time it keeps refreshing."
     },
     {
-     "key": "aa2103_activation_height",
+     "id": "market-maker-upgrade",
      "height": 85727000,
      "name": "Market-maker upgrade",
      "summary": "Order types, batch orders, self-trade prevention and the market-maker tier."
     },
     {
-     "key": "aa2103b_activation_height",
+     "id": "margin-at-fill-price",
      "height": 85727000,
      "name": "Margin at fill price",
      "summary": "Margin is reserved at the price an order can fill at; a price band through the mark."
     },
     {
-     "key": "aa2160_activation_height",
+     "id": "open-interest-caps-and-signed-asset-moves",
      "height": 478651191,
-     "name": "Open-interest caps and owner-only money moves",
-     "summary": "Orders and fills that would take a market past its open-interest cap are refused (closing and reduce-only are not); every asset move needs the owner's own signature; creating a vault costs a fee paid to the treasury."
+     "name": "Open-interest caps and signed asset moves",
+     "summary": "Orders and fills that would take a market past its open-interest cap are refused (closing and reduce-only are not); every asset move needs the account holder's own signature; creating a vault costs a fee paid to the treasury."
     },
     {
-     "key": "aa2172_activation_height",
+     "id": "stop-orders-fee-settings-and-partial-liquidation",
      "height": 478651191,
      "name": "Stop orders, fee settings and partial liquidation",
-     "summary": "Stop, take-profit and stop-loss orders rest on chain and fire when the mark reaches their trigger; the perps taker and maker fees are owner settings; an isolated position is liquidated in part where that restores it."
+     "summary": "Stop, take-profit and stop-loss orders rest on chain and fire when the mark reaches their trigger; the perps taker and maker fees are chain settings; an isolated position is liquidated in part where that restores it."
     },
     {
-     "key": "aa2179_activation_height",
+     "id": "per-market-order-limits",
      "height": 478651191,
      "name": "Per-market order limits",
-     "summary": "Each market carries its own largest limit order, largest market order, largest order value and largest position per account, set by the owners; an order over a limit is refused at submission and at apply with its code."
+     "summary": "Each market carries its own largest limit order, largest market order, largest order value and largest position per account; an order over a limit is refused at submission and at apply with its code."
     }
    ],
    "rollback": "df1116da247abf5f",
    "class": 1,
-   "notes": "Release 8dc00864f09c7d88 reads the Arbitrum vault through two separately keyed endpoints that must agree on the block hash and on the values read at that block, and checks each read against the vault's running totals: a surplus is accepted with a warning, an unexplained decrease is refused until cleared, and an unreadable read record is set aside. These checks are in the node's read layer only: consensus rules, activation heights and the signer daemon are the same as df1116da247abf5f. Rollback: df1116da247abf5f at any height."
+   "notes": "Release 8dc00864f09c7d88 reads the Arbitrum vault through two separately keyed endpoints that must agree on the block hash and on the values read at that block, and checks each read against the vault's running totals: a surplus is accepted with a warning, an unexplained decrease is refused until cleared, and an unreadable read record is set aside. These checks are in the node's read layer only: consensus rules, activation heights and the signer daemon are the same as df1116da247abf5f. Rollback: df1116da247abf5f at any height.",
+   "activation_id": "named-agents"
   },
   {
    "sha16": "df1116da247abf5f",
